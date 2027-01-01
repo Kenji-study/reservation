@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+	PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+	"https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="io.github.kenjistudy.reservation.menu.MenuMapper">
+	<select id="findAll" resultType="io.github.kenjistudy.reservation.menu.Menu">
+		SELECT id, name, description, duration_minutes, price, display_order, published, version, created_at, updated_at
+		FROM menu
+		ORDER BY display_order, id
+	</select>
+</mapper>

@@ -2,6 +2,7 @@
 spring-boot = "4.1.1"
 spring-dependency-management = "1.1.7"
 mybatis-spring-boot-starter = "4.1.0"
+mybatis = "3.5.19"
 
 [plugins]
 spring-boot = { id = "org.springframework.boot", version.ref = "spring-boot" }
@@ -19,3 +20,4 @@ spring-boot-starter-flyway = { module = "org.springframework.boot:spring-boot-st
 spring-boot-starter-flyway-test = { module = "org.springframework.boot:spring-boot-starter-flyway-test" }
 flyway-database-postgresql = { module = "org.flywaydb:flyway-database-postgresql" }
 mybatis-spring-boot-starter = { module = "org.mybatis.spring.boot:mybatis-spring-boot-starter", version.ref = "mybatis-spring-boot-starter" }
+mybatis = { module = "org.mybatis:mybatis", version.ref = "mybatis" }
