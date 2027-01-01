@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja" xmlns:th="http://www.thymeleaf.org">
+<head>
+	<meta charset="UTF-8">
+	<title>メニュー一覧</title>
+</head>
+<body>
+	<h1>メニュー一覧</h1>
+	<p th:if="${#lists.isEmpty(menus)}">メニューがありません</p>
+	<table th:unless="${#lists.isEmpty(menus)}">
+		<thead>
+			<tr>
+				<th>メニュー名</th>
+				<th>所要時間（分）</th>
+				<th>料金（円）</th>
+				<th>表示順</th>
+				<th>公開</th>
+			</tr>
+		</thead>
+		<tbody>
+			<tr th:each="menu:${menus}">
+				<td th:text="${menu.name}"></td>
+				<td th:text="${menu.durationMinutes}"></td>
+				<td th:text="${menu.price}"></td>
+				<td th:text="${menu.displayOrder}"></td>
+				<td th:text="${menu.published ? '公開':'非公開'}"></td>
+			</tr>
+		</tbody>
+	</table>
+</body>
+</html>
