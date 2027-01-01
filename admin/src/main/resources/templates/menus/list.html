@@ -23,7 +23,7 @@
 				<td th:text="${menu.durationMinutes}"></td>
 				<td th:text="${menu.price}"></td>
 				<td th:text="${menu.displayOrder}"></td>
-				<td th:text="${menu.published ? '公開':'非公開'}"></td>
+				<td th:text="${menu.published} ? #{menu.published.true}:#{menu.published.false}"></td>
 			</tr>
 		</tbody>
 	</table>
