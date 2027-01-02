@@ -1,3 +1,7 @@
 spring:
   application:
     name: reservation-admin
+mybatis:
+  configuration:
+    arg-name-based-constructor-auto-mapping: true
+    map-underscore-to-camel-case: true
