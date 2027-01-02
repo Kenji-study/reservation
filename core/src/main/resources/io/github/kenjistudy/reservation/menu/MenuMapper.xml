@@ -8,4 +8,9 @@
 		FROM menu
 		ORDER BY display_order, id
 	</select>
+	<select id="findById" resultType="io.github.kenjistudy.reservation.menu.Menu">
+		SELECT id, name, description, duration_minutes, price, display_order, published, version, created_at, updated_at
+		FROM menu
+		WHERE id = #{id}
+	</select>
 </mapper>

@@ -17,4 +17,9 @@ public class MenuAdminService {
 	public List<Menu> findAll() {
 		return menuMapper.findAll();
 	}
+
+	public Menu findById(long id) {
+		return menuMapper.findById(id)
+			.orElseThrow(() -> new MenuNotFoundException(id));
+	}
 }
